@@ -11,7 +11,7 @@
 | Project | What it is | Links |
 | --- | --- | --- |
 | **Sketchify** | Real-time multiplayer party game for friend groups: Socket.IO game loop, LiveKit voice, GPT-4o-mini vision and an AI guesser | [code](https://github.com/Hriday2406/sketchify) |
-| **Expensify** | Personal, offline-first Android expense tracker: screenshot OCR, bank-SMS import via a native Capacitor plugin, 339 backend tests + Playwright e2e | [app](https://github.com/Hriday2406/Expensify) · [backend](https://github.com/Hriday2406/Expensify-backend) |
+| **Expensify** | Personal, offline-first Android expense tracker: screenshot OCR, bank-SMS import via a native Capacitor plugin, 339 backend tests + Playwright e2e | [backend](https://github.com/Hriday2406/Expensify-backend) (app code private) |
 | **tally-xlsx** | Turns Tally ledger exports into Excel audit workpapers, fully in the browser; used by a chartered accountant | [live](https://tally-xlsx.hriday.dev/) · [code](https://github.com/Hriday2406/tally-xlsx) |
 | **FemFit** | Cycle-aware women's fitness web app; I built the frontend and co-built the backend | [live](https://femfit-alpha.vercel.app/) |
 
