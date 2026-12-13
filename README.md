@@ -4,7 +4,7 @@ Hi ![Waving hand](https://user-images.githubusercontent.com/18350557/176309783-0
 Tech Lead at retailone.ai | Full-stack engineer who ships production AI systems
 ----------------------------------------------
 
-- I lead engineering across our AI systems, the mobile app and the backend. **Eva**, the AI concierge I architected, answers 12,500+ shopper questions a month across 10 malls.
+- I lead engineering across our AI systems, the mobile app and the backend. **Eva**, the AI concierge I architected, answers 12,500+ shopper questions a month across multiple malls and open markets.
 - Intern to Tech Lead in 10 months. I taught myself to code through [The Odin Project](https://www.theodinproject.com/).
 - In AI work, I keep the model's job small: anything that can be decided in code is decided before the model runs.
 
