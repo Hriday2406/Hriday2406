@@ -13,6 +13,7 @@ My day-job code is private, so the projects below are the code you can read.
 ### Projects
 
 - **[tally-xlsx](https://github.com/Hriday2406/tally-xlsx)**: turns Tally exports into formatted Excel audit workpapers, entirely in the browser. Built for a CA friend, who used it heavily. [Open the app](https://tally-xlsx.hriday.dev/)
+- **[Second Serve Delhi](https://www.secondservedelhi.com/)**: website for a food-rescue non-profit in Delhi, built with Claude.
 - **Expensify**: a personal expense tracker that logs payments from bank SMS and keeps working offline. Built spec-first, with about 340 backend tests. _Backend code coming soon._
 - **Sketchify**: a multiplayer party game for 2–15 friends over live voice, with AI writing the prompts. _Code coming soon._
 - **FemFit**: cycle-aware women's fitness. My neighbour and I took a vibe-coded app to a working prototype.
